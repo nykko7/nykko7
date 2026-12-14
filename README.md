@@ -6,15 +6,15 @@ Hoy desarrollo software para plantas concentradoras mineras en **Kapptek**. La m
 
 ## En qué he trabajado
 
-**Amina · balance metalúrgico (Kapptek, 2025 – hoy)**
-Plataforma web con la que las plantas registran sus balances diarios, cierran el mes y generan reportes en Excel y PDF. Soy su desarrollador principal: arquitectura, backend, frontend, base de datos, CI/CD e instalación local en servidores de planta.
-`Next.js` `TypeScript` `tRPC` `Drizzle ORM` `PostgreSQL` `SQL Server` `Jest` `Playwright` `Docker`
+**Plataforma de balance metalúrgico (Kapptek, 2025 – hoy)**
+Plataforma web con la que las plantas registran sus balances diarios, cierran el mes y generan reportes en Excel y PDF. Soy su desarrollador principal: arquitectura, backend, frontend, base de datos, CI/CD y despliegue en servidores de planta.
+`Next.js` `TypeScript` `tRPC` `Drizzle ORM` `PostgreSQL` `Jest` `Playwright` `Docker`
 
-**RockID, FrothID y LoadID · monitoreo de procesos (Kapptek)**
+**Monitoreo de procesos con visión por computador y sensores (Kapptek)**
 Aplicaciones que muestran en tiempo real lo que miden cámaras y sensores en planta: tamaño de roca, espuma de flotación (con un servicio en Python que segmenta burbujas en video) e impactos en molinos.
 `Next.js` `tRPC` `PostgreSQL` `Python`
 
-**Segmentación de lesiones tumorales · proyecto FONDEF (U. de Chile y U. de Concepción, 2024 – 2025)**
+**Segmentación de lesiones tumorales · proyecto FONDEF (U. de Chile y U. de Concepción, 2023 – 2025)**
 Una extensión de 3D Slicer para que radiólogos etiqueten lesiones con MedSAM, y una plataforma web para revisar pacientes y estudios, ver las segmentaciones automáticas en un visor DICOM (OHIF) y seguir cada lesión en el tiempo.
 `Next.js` `tRPC` `Drizzle ORM` `PostgreSQL` `Keycloak` → [segmentations-list](https://github.com/nykko7/segmentations-list)
 
